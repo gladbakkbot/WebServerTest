@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dancing Monkey</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <div class="bg"></div>
+    <main class="card">
+      <h1>You pressed Great 🎉</h1>
+      <img
+        class="monkey"
+        src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif"
+        alt="Dancing monkey"
+      />
+      <div class="button-row">
+        <a class="btn btn-secondary" href="{{ url_for('dashboard') }}">Back</a>
+      </div>
+    </main>
+  </body>
+</html>
